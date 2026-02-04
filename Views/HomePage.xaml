@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="EbankApp.Views.HomePage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:EbankApp.Views">
+
+    <Grid>
+
+        <!-- Основной UI -->
+        <VerticalStackLayout Padding="30" Spacing="20">
+            <Label
+                Text="Home Page"
+                FontSize="24"
+                HorizontalOptions="Center"/>
+
+            <Button
+                x:Name="LogoutButton"
+                Text="Logout"
+                Clicked="Logout_Clicked"/>
+        </VerticalStackLayout>
+
+        <!-- Оверлей блокировки -->
+        <views:LockScreenOverlay x:Name="LockOverlay"/>
+
+    </Grid>
+</ContentPage>

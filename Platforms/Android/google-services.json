@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "946984471695",
+    "project_id": "ebankapp-155fa",
+    "storage_bucket": "ebankapp-155fa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:946984471695:android:f9a30fb7c27afe3aa4b4fa",
+        "android_client_info": {
+          "package_name": "com.companyname.ebankapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDF-qA-JW1uirQIAzxDDiFiAiW1YqRPIe0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

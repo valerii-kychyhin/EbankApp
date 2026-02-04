@@ -1,0 +1,36 @@
+EbankApp/
+│
+├── App.xaml
+├── App.xaml.cs
+├── AppShell.xaml
+├── AppShell.xaml.cs
+│
+├── Core/
+│   └── Models/
+│       └── SmartIdState.cs
+│
+├── Services/
+│   ├── Auth/
+│   │   ├── AuthService.cs
+│   │   ├── FakeSmartIdService.cs
+│   │   ├── IAuthService.cs
+│   │   ├── IFakeSmartIdService.cs
+│   │   └── TokenStore.cs
+│   │
+│   └── Security/
+│       ├── BiometricService.cs
+│       └── IdleTimeoutService.cs
+│
+├── ViewModels/
+│   ├── HomeViewModel.cs
+│   └── SmartIdViewModel.cs
+│
+└── Views/
+    ├── HomePage.xaml
+    ├── HomePage.xaml.cs
+    ├── LockScreenOverlay.xaml
+    ├── LockScreenOverlay.xaml.cs
+    ├── SmartIdPage.xaml
+    └── SmartIdPage.xaml.cs
+
+
